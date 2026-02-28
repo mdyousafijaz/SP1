@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Social Platform</title>
+    <!-- Google Fonts: Outift & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="ti ti-infinity"></i>
+                </div>
+                <h2>Nexus</h2>
+            </div>
+            
+            <ul class="nav-links">
+                <li class="active"><a href="#"><i class="ti ti-home"></i> Home</a></li>
+                <li><a href="#"><i class="ti ti-compass"></i> Explore</a></li>
+                <li><a href="#"><i class="ti ti-bell"></i> Notifications <span class="badge">3</span></a></li>
+                <li><a href="#"><i class="ti ti-message-circle"></i> Messages</a></li>
+                <li><a href="#"><i class="ti ti-bookmark"></i> Bookmarks</a></li>
+                <li><a href="#"><i class="ti ti-user"></i> Profile</a></li>
+            </ul>
+
+            <button class="btn-primary create-btn">Create Post</button>
+            
+            <div class="user-profile-min">
+                <img src="https://i.pravatar.cc/150?img=68" alt="User Avatar" class="avatar">
+                <div class="user-info">
+                    <h4>Alex Rivers</h4>
+                    <p>@arivers</p>
+                </div>
+                <i class="ti ti-dots"></i>
+            </div>
+        </nav>
+
+        <!-- Main Feed Area -->
+        <main class="feed-area">
+            <header class="mobile-header">
+                <h2>Home</h2>
+                <i class="ti ti-sparkles"></i>
+            </header>
+
+            <!-- Create Post Box -->
+            <div class="create-post-box glass-panel">
+                <div class="create-post-top">
+                    <img src="https://i.pravatar.cc/150?img=68" alt="User Avatar" class="avatar">
+                    <textarea id="post-input" placeholder="What's happening?"></textarea>
+                </div>
+                <div class="create-post-bottom">
+                    <div class="post-actions">
+                        <button class="action-btn"><i class="ti ti-photo"></i></button>
+                        <button class="action-btn"><i class="ti ti-gif"></i></button>
+                        <button class="action-btn"><i class="ti ti-chart-bar"></i></button>
+                        <button class="action-btn"><i class="ti ti-mood-smile"></i></button>
+                    </div>
+                    <button class="btn-primary" id="submit-post-btn">Post</button>
+                </div>
+            </div>
+
+            <!-- Feed Container -->
+            <div id="feed-container">
+                <!-- Example Post 1 -->
+                <article class="post glass-panel">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Sarah J" class="avatar">
+                        <div class="post-meta">
+                            <h4>Sarah Jenkins <span class="verified"><i class="ti ti-discount-check-filled"></i></span></h4>
+                            <p>@sjenkins • 2h</p>
+                        </div>
+                        <button class="post-options"><i class="ti ti-dots"></i></button>
+                    </div>
+                    <div class="post-content">
+                        <p>Just launched my new portfolio! 🚀 Really happy with how the glassmorphism effects turned out. What do you all think?</p>
+                        <div class="post-image-placeholder gradient-1">
+                            <i class="ti ti-color-swatch"></i>
+                        </div>
+                    </div>
+                    <div class="post-footer">
+                        <button class="engagement-btn"><i class="ti ti-message-circle"></i> 24</button>
+                        <button class="engagement-btn"><i class="ti ti-repeat"></i> 12</button>
+                        <button class="engagement-btn active"><i class="ti ti-heart"></i> 148</button>
+                        <button class="engagement-btn"><i class="ti ti-share"></i></button>
+                    </div>
+                </article>
+
+                <!-- Example Post 2 -->
+                <article class="post glass-panel">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Mark D" class="avatar">
+                        <div class="post-meta">
+                            <h4>Mark Dawson</h4>
+                            <p>@markd_dev • 5h</p>
+                        </div>
+                        <button class="post-options"><i class="ti ti-dots"></i></button>
+                    </div>
+                    <div class="post-content">
+                        <p>Exploring the possibilities of WebGL today. The performance gains are incredible when handled correctly. Anyone have good learning resources?</p>
+                    </div>
+                    <div class="post-footer">
+                        <button class="engagement-btn"><i class="ti ti-message-circle"></i> 56</button>
+                        <button class="engagement-btn"><i class="ti ti-repeat"></i> 4</button>
+                        <button class="engagement-btn"><i class="ti ti-heart"></i> 89</button>
+                        <button class="engagement-btn"><i class="ti ti-share"></i></button>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <!-- Right Side - Trending -->
+        <aside class="right-sidebar">
+            <div class="search-bar glass-panel">
+                <i class="ti ti-search"></i>
+                <input type="text" placeholder="Search Nexus">
+            </div>
+
+            <div class="trending-panel glass-panel">
+                <h3>Trending Now</h3>
+                <div class="trending-item">
+                    <p class="category">Technology • Trending</p>
+                    <h4>#WebDesign</h4>
+                    <p class="stats">12.5K posts</p>
+                </div>
+                <div class="trending-item">
+                    <p class="category">Design • Trending</p>
+                    <h4>Glassmorphism</h4>
+                    <p class="stats">8,230 posts</p>
+                </div>
+                <div class="trending-item">
+                    <p class="category">Development • Trending</p>
+                    <h4>VanillaJS</h4>
+                    <p class="stats">4,120 posts</p>
+                </div>
+                <button class="show-more">Show more</button>
+            </div>
+
+            <div class="suggestions-panel glass-panel">
+                <h3>Who to follow</h3>
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/150?img=47" alt="Jane" class="avatar">
+                    <div class="user-info">
+                        <h4>Jane Doe</h4>
+                        <p>@janed</p>
+                    </div>
+                    <button class="btn-outline">Follow</button>
+                </div>
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/150?img=13" alt="Mike" class="avatar">
+                    <div class="user-info">
+                        <h4>Mike Smith</h4>
+                        <p>@msmith</p>
+                    </div>
+                    <button class="btn-outline">Follow</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
